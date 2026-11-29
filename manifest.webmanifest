@@ -1,0 +1,45 @@
+{
+  "id": "./",
+  "name": "Old Dragon Day 2026",
+  "short_name": "ODD 2026",
+  "description": "Fichas sincronizadas, Escudo do Mestre e Livro I para Old Dragon 2ª Edição com múltiplas mesas.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e3e8d6",
+  "theme_color": "#1f2b23",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Grupo de Aventureiros",
+      "short_name": "Grupo",
+      "url": "./personagens/index.html"
+    },
+    {
+      "name": "Livro I (OD2)",
+      "short_name": "Livro I",
+      "url": "./livro-regras/index.html"
+    }
+  ]
+}

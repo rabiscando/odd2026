@@ -10,6 +10,7 @@ Este repositório contém **apenas os arquivos necessários para a execução da
 - **Apresentação & Hub do Grupo (`index.html`, `personagens/`):** seleção e posse exclusiva de personagens em tempo real, rolador integrado (`d4` a `d20`), magias completas, condições/buffs, entrega de itens e divisão de moedas entre personagens.
 - **Escudo do Mestre (`escudo-mestre/`, protegido por senha):** controle de combate e iniciativa, pedidos instantâneos de rolagem, rastreador de encontros, premiação de tesouros/XP, dano/cura em grupo e quadro público de descobertas sem spoilers.
 - **Livro I Completo (`livro-regras/`):** leitor web pesquisável com capítulos, tabelas, Grimório e Glossário.
+- **Aplicativo instalável (PWA):** suporte a instalação nativa via menu/configurações do navegador (`Instalar aplicativo` / `Adicionar à tela inicial`) com `manifest.webmanifest`, `sw.js` e ícones próprios sem cache de API/SSE ou páginas protegidas.
 
 ## Executar localmente
 
@@ -26,8 +27,15 @@ O servidor inicia por padrão em `http://localhost:3040` (configurável via vari
 ```text
 .
 ├── index.html                        # Página inicial e entrada por Código da Mesa
+├── manifest.webmanifest              # Manifesto PWA (desktop, Android e iOS)
+├── sw.js                             # Service Worker pass-through seguro para instalação
 ├── package.json                      # Manifesto Node.js (script start)
 ├── server.mjs                        # Servidor HTTP + SSE, autenticação por mesa e proteção de rotas
+├── icons/
+│   ├── icon-192.png                  # Ícone padrão 192x192
+│   ├── icon-512.png                  # Ícone padrão 512x512
+│   ├── icon-maskable.png             # Ícone adaptável Android (maskable)
+│   └── apple-touch-icon.png          # Ícone iOS Safari 180x180
 ├── escudo-mestre/
 │   └── index.html                    # Portal de login e criação de mesas (sem spoilers)
 ├── livro-regras/

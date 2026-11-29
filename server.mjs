@@ -672,6 +672,7 @@ const MIME = {
   ".mjs": "application/javascript; charset=utf-8",
   ".css": "text/css; charset=utf-8",
   ".json": "application/json; charset=utf-8",
+  ".webmanifest": "application/manifest+json; charset=utf-8",
   ".webp": "image/webp",
   ".png": "image/png",
   ".svg": "image/svg+xml",
@@ -686,12 +687,14 @@ function serveFile(res, filePath, noStore = false) {
     return;
   }
   const ext = path.extname(filePath).toLowerCase();
+  const base = path.basename(filePath);
   const headers = {
     "Content-Type": MIME[ext] || "application/octet-stream",
     "X-Content-Type-Options": "nosniff"
   };
   if (noStore) headers["Cache-Control"] = "no-store, private";
-  else if (ext === ".html") headers["Cache-Control"] = "no-cache";
+  else if (ext === ".html" || ext === ".webmanifest" || base === "sw.js") headers["Cache-Control"] = "no-cache";
+  if (base === "sw.js") headers["Service-Worker-Allowed"] = "/";
   res.writeHead(200, headers);
   fs.createReadStream(filePath).pipe(res);
 }

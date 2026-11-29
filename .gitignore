@@ -1,0 +1,28 @@
+# Ignora todo o .od/, mantendo apenas os 2 arquivos exigidos em runtime pelo server.mjs
+.od/*
+!.od/data/
+.od/data/*
+!.od/data/personagens.json
+!.od/private/
+.od/private/*
+!.od/private/escudo-app.html
+
+# Diretório de fontes/PDFs originais de regras (já compilado em livro-regras/index.html)
+regras/
+
+# Arquivos auxiliares em personagens/ e escudo-mestre/ não usados em runtime
+personagens/*.pdf
+personagens/*.jpg
+personagens/*.md
+escudo-mestre/*.md
+
+# Node & Python artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.tmp*
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db

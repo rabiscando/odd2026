@@ -1,0 +1,1004 @@
+{
+  "evento": "Old Dragon Day 2026",
+  "sistema": "Old Dragon 2ª Edição",
+  "estagio": "Avançado (9º Nível)",
+  "magiasCatalogo": {
+    "Arma Abençoada": {
+      "circulo": 1,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 1",
+      "pagina": "pág. 107",
+      "alcance": "Toque",
+      "duracao": "1 turno",
+      "jp": "Nenhuma",
+      "noNivel9": "Todos os ataques com a arma não mágica abençoada são Fáceis (+2); armas naturais, de madeira ou pedra recebem +1d4 de dano.",
+      "resumo": "Abençoa uma arma não mágica: todo ataque passa a ser Ataque Fácil (+2). Armas naturais, de madeira ou de pedra recebem +1d4 de dano.",
+      "descricaoCompleta": [
+        "Esta magia permite ao conjurador abençoar qualquer arma não mágica. Todo ataque com essa arma é um ataque fácil.",
+        "Caso a arma abençoada seja uma arma natural, de madeira ou de pedra, receberá ainda um bônus de +1d4 no dano causado."
+      ]
+    },
+    "Constrição": {
+      "circulo": 1,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 1",
+      "pagina": "pág. 110",
+      "alcance": "18 metros",
+      "duracao": "1 turno",
+      "jp": "Nenhuma",
+      "noNivel9": "Anima plantas em até 18 m por 1 turno; reduz a movimentação dos seres vivos na área em -1 m por rodada acumulada.",
+      "resumo": "Anima todas as plantas na área para agarrarem e apertarem seres vivos. Reduz a movimentação em 1 m por rodada enquanto permanecerem na área.",
+      "descricaoCompleta": [
+        "O conjurador consegue animar todas as plantas dentro do alcance da magia para agarrarem e apertarem todos os seres vivos que passem por ali.",
+        "Ao tentarem se locomover, os seres vivos terão sua movimentação reduzida em 1 para cada rodada que permanecerem dentro da área de efeito."
+      ]
+    },
+    "Luz": {
+      "circulo": 1,
+      "tradicao": "Divina / Arcana",
+      "tradicaoTexto": "Arcana 1, Divina 1",
+      "pagina": "pág. 119",
+      "alcance": "Especial (toque ou 3m + 1,5m/nível)",
+      "duracao": "12 turnos",
+      "jp": "JPS nega (nos olhos)",
+      "noNivel9": "Objeto ilumina raio de 6 m; nos olhos alcance de 16,5 m (3m + 1,5m × 9), cegando por 12 turnos se falhar na JPS.",
+      "resumo": "Objeto tocado ilumina 6 m de raio como uma tocha. Nos olhos de um alvo (até 16,5 m no 9º nível): JPS ou fica cego pela duração. Versão reversa: Escuridão (4,5 m de raio, cega mesmo com Infravisão).",
+      "descricaoCompleta": [
+        "O objeto alvo tocado produz luz tão brilhante quanto uma tocha, iluminando uma área com raio de 6 metros.",
+        "Se conjurada nos olhos de um alvo a até 3m + 1,5m/nível do conjurador, a vítima que não passar em uma JPS fica cega até o final da duração da magia. Neste caso, a luz mágica se apaga e não causa nenhum outro efeito."
+      ],
+      "reversa": {
+        "nome": "Escuridão",
+        "nota": "Identificar na memorização se optar pela versão reversa (LB1, pág. 100).",
+        "texto": [
+          "Escuridão é a versão reversa que permite interromper qualquer fonte de luz, apagando tochas, velas, lâmpadas ou até mesmo dissipando uma magia Luz lançada anteriormente e criando uma área de 4,5 metros de raio de escuridão mágica, deixando todos dentro da área cegos (mesmo se possuírem Infravisão).",
+          "Se conjurada nos olhos de um alvo tocado pelo conjurador, a vítima que não passar em uma JPS fica cega até o final da duração da magia. Neste caso, a escuridão mágica some e não causa nenhum outro efeito."
+        ]
+      }
+    },
+    "Santuário": {
+      "circulo": 1,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 1",
+      "pagina": "pág. 131",
+      "alcance": "Pessoal",
+      "duracao": "1 turno + 1/nível",
+      "jp": "JPS nega",
+      "noNivel9": "Duração de 10 turnos (1 + 9); quem tentar atacar precisa passar em JPS ou ignora o conjurador.",
+      "resumo": "Aura protetora: quem tentar atacar o conjurador precisa passar numa JPS ou ignora-o e não ataca. Não protege de magias em área; dissipa se o conjurador atacar ou lançar magia ofensiva.",
+      "descricaoCompleta": [
+        "Esta magia cria uma aura de proteção no conjurador. Todos que desejarem atacar o conjurador devem realizar uma JPS. Caso falhem, não conseguirão atacá-lo, ignorando sua presença até o final do efeito da magia.",
+        "Santuário não protege do efeito de magias de área, e perde o efeito (dissipando-se) caso o conjurador ataque ou conjure magias de ataque."
+      ]
+    },
+    "Curar Ferimentos": {
+      "circulo": 1,
+      "tradicao": "Divina (Cura Milagrosa)",
+      "tradicaoTexto": "Divina 1 (3º/5º/7º círculos)",
+      "pagina": "pág. 111–112",
+      "alcance": "Toque",
+      "duracao": "Instantânea",
+      "jp": "JPC evita (versão reversa)",
+      "noNivel9": "Via Cura Milagrosa (Eledriel 9º): troca qualquer magia memorizada por Curar Ferimentos de 1º círculo (1d8 PV) ou de 3º círculo (2d8 PV).",
+      "resumo": "1º círculo cura 1d8 PV; modificada no 3º círculo (disponível via Cura Milagrosa no 6º+ nível) cura 2d8 PV. Não remove doenças, venenos ou paralisia.",
+      "curaDados": "1d8",
+      "curaDados3": "2d8",
+      "descricaoCompleta": [
+        "Cura 1d8 pontos de vida. Esta magia também pode ser modificada e memorizada como uma magia de círculo superior.",
+        "Uma magia de Curar Ferimentos é capaz de remover uma infecção causada pela mordida de um Zumbi, mas não remove os efeitos da paralisia, não cura doenças e nem neutraliza venenos ou elimina qualquer outra condição de saúde do alvo, restaurando apenas pontos de vida perdidos."
+      ],
+      "detalhesLista": [
+        "1º círculo: cura 1d8 pontos de vida.",
+        "3º círculo: cura 2d8 pontos de vida (acessível por Cura Milagrosa a partir do 6º nível).",
+        "5º círculo: cura 3d8 pontos de vida (acessível por Cura Milagrosa a partir do 10º nível).",
+        "7º círculo: cura completamente os pontos de vida do alvo, além de curar ferimentos mais específicos como membros torcidos, ossos quebrados ou contundidos. Porém, não pode regenerar membros amputados ou inutilizados como um olho perfurado."
+      ],
+      "reversa": {
+        "nome": "Causar Ferimentos",
+        "nota": "Versão reversa ofensiva (escolhida na memorização, respeitando alinhamento/divindade).",
+        "texto": [
+          "Causar Ferimentos é a versão reversa que permite causar dano ao invés de curar. A versão de 7º círculo permite matar o alvo. Uma JPC evita esses efeitos."
+        ]
+      },
+      "rolagensExtra": [
+        { "dice": "1d8", "label": "Rolar 1d8 PV (1º círculo)", "tone": "ok" },
+        { "dice": "2d8", "label": "Rolar 2d8 PV (3º círculo)", "tone": "ok" }
+      ]
+    },
+    "Abençoar": {
+      "circulo": 2,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 2",
+      "pagina": "pág. 105",
+      "alcance": "Toque",
+      "duracao": "6 turnos",
+      "jp": "Especial (JPS nega na reversa)",
+      "noNivel9": "Concede +3 (+1 a cada 3 níveis) nas jogadas de ataque e nas JPS do alvo tocado por 6 turnos.",
+      "resumo": "Concede ao alvo tocado +1 nas jogadas de ataque e nas JPS a cada 3 níveis do conjurador (+3 no 9º nível). Versão reversa: Profanar (-1).",
+      "descricaoCompleta": [
+        "Uma bênção é concedida pela divindade do conjurador, concedendo ao alvo tocado um bônus de +1 nas jogadas de ataque e nas JPS a cada 3 níveis de conjurador."
+      ],
+      "reversa": {
+        "nome": "Profanar",
+        "nota": "Disponível para personagens caóticos (Eledriel é Ordeiro).",
+        "texto": [
+          "Profanar é a versão reversa para personagens caóticos, concedendo uma penalidade de 1 nas jogadas de ataque e Jogadas de Proteção do alvo tocado. Uma JPS nega tais efeitos."
+        ]
+      }
+    },
+    "Ajuda": {
+      "circulo": 2,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 2",
+      "pagina": "pág. 105",
+      "alcance": "Toque",
+      "duracao": "2 turnos",
+      "jp": "Nenhuma",
+      "noNivel9": "Anula até 1d4 + 4 pontos de vida (+1 a cada 2 níveis) do próximo dano sofrido pelo conjurador.",
+      "resumo": "Anula a perda de até 1d4 PV + 1 a cada 2 níveis (+4 no 9º nível, total 1d4+4) do próximo dano sofrido pelo conjurador. Excedente após o dano é descartado.",
+      "descricaoCompleta": [
+        "Esta magia concede uma ajuda de sua divindade, anulando a perda de até 1d4 pontos de vida +1 a cada 2 níveis do conjurador do próximo dano sofrido pelo conjurador.",
+        "Pontos de vida anulados que sobram após o próximo dano recebido pelo conjurador devem ser descartados."
+      ],
+      "rolagensExtra": [
+        { "dice": "1d4+4", "label": "Rolar 1d4+4 PV anulados", "tone": "ok" }
+      ]
+    },
+    "Bom Fruto": {
+      "circulo": 2,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 2",
+      "pagina": "pág. 108",
+      "alcance": "Toque",
+      "duracao": "Especial",
+      "jp": "Nenhuma",
+      "noNivel9": "Abençoa 2d4 frutos; 1 PV/nível (9 PV no 9º), respeitando o teto oficial de no máx. 8 PV recuperados a cada 24 horas.",
+      "resumo": "Abençoa 2d4 frutos. Quem comer recupera 1 PV por nível do conjurador (9 PV no 9º nível), até o máximo de 8 PV por 24 horas (conforme texto oficial).",
+      "descricaoCompleta": [
+        "Com esta magia, o conjurador é capaz de abençoar 2d4 frutos e torná-los mágicos.",
+        "Quem comer destes frutos recuperará 1 ponto de vida perdido por nível do conjurador. A cada 24 horas, apenas 8 pontos de vida podem ser recuperados com esta magia."
+      ],
+      "rolagensExtra": [
+        { "dice": "2d4", "label": "Rolar 2d4 frutos", "tone": "ok" }
+      ]
+    },
+    "Silêncio": {
+      "circulo": 2,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 2",
+      "pagina": "pág. 131",
+      "alcance": "54 metros",
+      "duracao": "12 turnos",
+      "jp": "Nenhuma",
+      "noNivel9": "Esfera móvel com 4,5 m de raio no alvo/objeto por 12 turnos; anula todo som e impede conjuração.",
+      "resumo": "Cria silêncio mágico em raio de 4,5 m ao redor do alvo/objeto, movendo-se com ele. Nenhum som sai da área e é impossível conjurar magias dentro dela.",
+      "descricaoCompleta": [
+        "Um silêncio mágico cai sobre uma área de 4,5 metros de raio ao redor do alvo, ou objeto alvo, movendo-se com ele.",
+        "Nenhum barulho emitido dentro da área pode ser ouvido além de seus limites, não importa o quão alto for. Não é possível conjurar magias dentro de uma área sob o efeito da magia Silêncio."
+      ]
+    },
+    "Oração": {
+      "circulo": 3,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 3",
+      "pagina": "pág. 123",
+      "alcance": "Pessoal (raio 9 m)",
+      "duracao": "Especial (1 turno / 5 níveis)",
+      "jp": "Nenhuma",
+      "noNivel9": "Duração de 1 turno; aliados em 9 m fazem JP Fácil (+2) e inimigos declarados fazem JP Difícil (-2) (sobe para ±5 apenas no 10º nível).",
+      "resumo": "Aliados em até 9 m fazem suas JPs como teste Fácil (+2); inimigos declarados fazem suas JPs como teste Difícil (-2).",
+      "descricaoCompleta": [
+        "Todos os aliados em um raio de até 9 metros do conjurador passam a realizar suas Jogadas de Proteção com ajuste fácil, enquanto seus inimigos declarados passam a fazer suas Jogadas de Proteção com ajuste difícil.",
+        "Esse bônus é ampliado quando o conjurador possui 10 níveis, passando a ser muito fácil/muito difícil.",
+        "Os efeitos desta magia duram 1 turno para cada 5 níveis do conjurador."
+      ]
+    },
+    "Roupa Encantada": {
+      "circulo": 3,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 3",
+      "pagina": "pág. 130",
+      "alcance": "Pessoal",
+      "duracao": "1 turno + 1/nível",
+      "jp": "Nenhuma",
+      "noNivel9": "Duração de 10 turnos; concede +3 na CA (+2 base +1 por 3 níveis acima do 5º), cumulativo com a armadura normal.",
+      "resumo": "Encanta a roupa do conjurador, concedendo +2 na CA mais +1 a cada 3 níveis acima do 5º (+3 total no 9º nível), cumulativo com a armadura normal.",
+      "descricaoCompleta": [
+        "Esta magia encanta a roupa do conjurador, aumentando a sua classe de armadura.",
+        "O conjurador recebe um bônus de +2 na CA e um bônus de +1 a cada 3 níveis acima do nível 5. Esse bônus é cumulativo com o bônus de armadura normal do conjurador."
+      ]
+    },
+    "Adivinhação": {
+      "circulo": 4,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 4",
+      "pagina": "pág. 105",
+      "alcance": "Especial",
+      "duracao": "Especial",
+      "jp": "Nenhuma",
+      "noNivel9": "A divindade envia resposta indireta (sinal, frase ou enigma) revelando caminho, verdade, evento ou atividade.",
+      "resumo": "A divindade envia sinais indiretos (frases, enigmas ou presságios) revelando um caminho, verdade, evento ou atividade específica.",
+      "descricaoCompleta": [
+        "Pedindo ajuda para sua divindade, o conjurador recebe sinais mostrando-lhe um caminho, uma verdade, um evento ou uma atividade em específico.",
+        "A resposta desejada lhe será dada de forma indireta, como um sinal, frase, um enigma, etc."
+      ]
+    },
+    "Dissipar Magia": {
+      "circulo": 4,
+      "tradicao": "Divina / Arcana (3º)",
+      "tradicaoTexto": "Arcana 3, Divina 4",
+      "pagina": "pág. 113",
+      "alcance": "36 metros",
+      "duracao": "Permanente",
+      "jp": "Nenhuma",
+      "noNivel9": "Role 1d20 + 9 >= 5 + círculo da magia + nível do conjurador alvo (Clérigo dissipa divinas; Mago, arcanas; suprime itens mágicos por 1 turno).",
+      "resumo": "Dissipa outra magia (divina para Clérigos, arcana para Magos): 1d20 + seu nível (9) >= 5 + círculo da magia + nível do conjurador alvo. Suprime itens mágicos por 1 turno.",
+      "descricaoCompleta": [
+        "Esta magia pode ser usada para dissipar completamente os efeitos de outra magia lançada sobre um objeto ou área. A jogada para tentar dissipar a magia é de 1d20 + nível do personagem que está lançando a magia, contra uma dificuldade de 5 + círculo da magia a ser dissipada + nível do personagem que lançou a magia a ser dissipada.",
+        "Magos só podem dissipar magias arcanas e Clérigos só podem dissipar magias divinas. Esta magia não é capaz de desencantar permanentemente um item mágico, mas suprime seus efeitos por 1 turno."
+      ],
+      "detalhesLista": [
+        "Exemplo oficial (9º nível, pág. 113): um conjurador de 9º nível tentando dissipar uma magia de 3º círculo lançada por outro conjurador de 8º nível joga 1d20 + 9 e precisa obter 5 + 3 + 8 = 16 ou mais."
+      ],
+      "rolagensExtra": [
+        { "dice": "1d20+9", "label": "Rolar Dissipar (1d20+9)", "tone": "gema" }
+      ]
+    },
+    "Reviver Mortos": {
+      "circulo": 5,
+      "tradicao": "Divina",
+      "tradicaoTexto": "Divina 5",
+      "pagina": "pág. 130",
+      "alcance": "Toque",
+      "duracao": "Instantânea",
+      "jp": "Nenhuma",
+      "noNivel9": "Revive cadáver intacto morto há no máx. 5 dias; alvo perde 1d6 CON permanente e repousa desacordado 1 dia por ponto perdido.",
+      "resumo": "Traz um cadáver intacto morto há no máximo 5 dias de volta à vida. O alvo perde 1d6 de Constituição permanentemente e fica desacordado em repouso 1 dia por ponto perdido.",
+      "descricaoCompleta": [
+        "Esta magia permite ao conjurador trazer um alvo de volta à vida, desde que esteja de posse do cadáver intacto e que o alvo não tenha morrido há mais de 5 dias.",
+        "Ser trazido de volta à vida desta forma faz com que 1d6 pontos de Constituição sejam perdidos, sem possibilidade de restauração. Alvos revividos, para se recuperarem do trauma da magia, precisam de 1 dia de repouso por ponto de Constituição perdido. Durante este tempo de recuperação, o alvo revivido fica em um estado semelhante ao coma, totalmente desacordado."
+      ],
+      "rolagensExtra": [
+        { "dice": "1d6", "label": "Rolar 1d6 CON perdida", "tone": "sangue" }
+      ]
+    },
+    "Enfeitiçar Pessoas": {
+      "circulo": 1,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 1",
+      "pagina": "pág. 114–115",
+      "alcance": "36 metros",
+      "duracao": "Especial (JPS por INT)",
+      "jp": "JPS nega",
+      "noNivel9": "Afeta humanoides vivos médios ou pequenos; obedece ordens (exceto ameaça clara à integridade); nova JPS se ferido.",
+      "resumo": "Humanoide vivo médio ou pequeno passa a tratar o conjurador como amigo confiável. Nova JPS se for ferido. Duração varia com a INT do alvo (1×/mês a 1×/hora).",
+      "descricaoCompleta": [
+        "Esta magia afeta humanoides vivos, médios ou pequenos. O alvo passa a considerar o conjurador como um amigo respeitável e confiável, obedecendo todas as suas ordens, desde que não haja uma clara ameaça à sua integridade. Ordens como atacar serão sempre seguidas, mesmo quando o alvo a ser atacado for infinitamente mais poderoso do que o alvo da magia.",
+        "Um sucesso em uma JPS nega o efeito desta magia. Se a criatura enfeitiçada for ferida, poderá realizar uma nova JPS. Após enfeitiçado, a Inteligência do alvo determina a continuação da duração de Enfeitiçar Pessoas:"
+      ],
+      "detalhesLista": [
+        "Inepto (INT 3–8): uma JPS por mês.",
+        "Mediano (INT 9–12): uma JPS por semana.",
+        "Inteligente (INT 13–16): uma JPS por dia.",
+        "Gênio (INT 17–18): uma JPS por hora."
+      ]
+    },
+    "Escudo Arcano": {
+      "circulo": 1,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 1",
+      "pagina": "pág. 115",
+      "alcance": "Pessoal",
+      "duracao": "2 turnos",
+      "jp": "Nenhuma",
+      "noNivel9": "Para Melina (CA 11), eleva proteção física como armadura +4 (CA 14+); absorve 100% de Mísseis Mágicos por 2 turnos.",
+      "resumo": "Escudo invisível que equivale a armadura +4 (se a CA já não for 14+) e absorve totalmente todo dano de Mísseis Mágicos.",
+      "descricaoCompleta": [
+        "O conjurador invoca um escudo invisível que o protege de ataques físicos, sejam estes projéteis, ataques à distância ou corpo a corpo.",
+        "O Escudo Arcano equivale a uma armadura com bônus de +4 e absorve totalmente o dano causado por mísseis mágicos. Se a Classe de Armadura do conjurador já for 14 ou superior, esta não causa efeito, a não ser no que diz respeito à absorção do dano dos mísseis mágicos."
+      ]
+    },
+    "Mãos Flamejantes": {
+      "circulo": 1,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 1",
+      "pagina": "pág. 120",
+      "alcance": "3 metros + 1/nível",
+      "duracao": "Instantânea",
+      "jp": "JPD reduz",
+      "noNivel9": "Leque triangular com alcance de 12 m (3m + 9m); causa 1d3 + 18 de dano (+2/nível, máx. +20); JPD metade.",
+      "resumo": "Leque triangular de fogo que causa 1d3 + 2 por nível (+18 no 9º nível; máx +20) a todos no alcance. JPD reduz o dano pela metade.",
+      "danoDados": "1d3+18",
+      "descricaoCompleta": [
+        "Ao formar um leque com as mãos, o conjurador emite um raio triangular de fogo afetando todos na área de alcance da magia.",
+        "Cada criatura atingida recebe 1d3 pontos de dano +2 pontos de dano adicionais por nível do conjurador até um máximo de +20. Uma JPD reduz o dano pela metade."
+      ]
+    },
+    "Mísseis Mágicos": {
+      "circulo": 1,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 1",
+      "pagina": "pág. 122",
+      "alcance": "45 metros",
+      "duracao": "Instantânea",
+      "jp": "Nenhuma",
+      "noNivel9": "Dispara 3 mísseis automáticos (1 a cada 3 níveis: 3 no 7º–9º nív.) causando 1d4 + 5 de dano cada (máx. +5), em alvos visíveis até 18 m entre si.",
+      "resumo": "Acerta automaticamente alvos na linha de visão (até 18 m entre alvos). No 9º nível dispara 3 mísseis, cada um causando 1d4+5 de dano.",
+      "danoDados": "1d4+5",
+      "rollCount": 3,
+      "rollLabel": "Rolar 3× 1d4+5",
+      "descricaoCompleta": [
+        "Um míssil mágico voa para onde o conjurador direcionar, acertando automaticamente os alvos. Para atingir uma criatura, é preciso que ela esteja na linha de visão do conjurador, o qual pode lançar 1 Míssil Mágico a cada 3 níveis, causando um dano de 1d4 pontos +1 por nível, até um máximo de +5.",
+        "Assim, o conjurador conjura 2 mísseis no 4º nível, 3 mísseis no 7º, 4 mísseis no 10º e 5 mísseis no 13º. Esses mísseis adicionais podem ser direcionados para alvos distintos desde que a distância entre os alvos não seja superior a 18 metros."
+      ]
+    },
+    "Sono": {
+      "circulo": 1,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 1",
+      "pagina": "pág. 132",
+      "alcance": "72 metros",
+      "duracao": "4d4 turnos",
+      "jp": "Nenhuma",
+      "noNivel9": "Afeta 2d4 + 2 DV (1d4+1 para cada 5 níveis), começando pelos de menor DV; duração de 4d4 turnos.",
+      "resumo": "Adormece inimigos começando pelos de menor DV (no 9º nível afeta 2d4+2 DV). Alvos dormindo são atacados como indefesos e acordam ao sofrer dano.",
+      "danoDados": "2d4+2",
+      "rollLabel": "Rolar 2d4+2 DV afetados",
+      "descricaoCompleta": [
+        "Esta magia coloca inimigos em um sono encantado, sem direito a uma Jogada de Proteção. Ela afeta criaturas baseada em seus dados de vida, afetando 1d4+1 DV para cada 5 níveis do conjurador. As primeiras criaturas afetadas são sempre as com menos dados de vida dentro do alcance da magia. Dados de vida remanescentes após a contagem são desperdiçados.",
+        "Criaturas adormecidas por esta magia permanecem dormindo até o final de sua duração ou até serem acordadas. São atacadas como se estivessem indefesas e despertarão após levarem o dano."
+      ],
+      "rolagensExtra": [
+        { "dice": "4d4", "label": "Rolar 4d4 turnos", "tone": "gema" }
+      ]
+    },
+    "Flecha Ácida": {
+      "circulo": 2,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 2",
+      "pagina": "pág. 116",
+      "alcance": "45 metros",
+      "duracao": "Instantânea (regressivo)",
+      "jp": "JPD reduz",
+      "noNivel9": "Exige ataque à distância (Melina BAD +4); acerta 1d4 de dano ácido regressivo (JPD reduz à metade).",
+      "resumo": "Com ataque à distância (BAD), acerta projétil ácido causando 1d4 de dano ácido regressivo (diminui 1 por rodada seguinte até 0). JPD reduz à metade.",
+      "danoDados": "1d4",
+      "descricaoCompleta": [
+        "O conjurador bem-sucedido em uma jogada de ataque à distância acerta um projétil ácido no alvo, causando 1d4 de dano ácido regressivo. Um sucesso em uma JPD reduz o dano à metade."
+      ],
+      "detalhesLista": [
+        "Regra de dano regressivo (LB1, pág. 148/165): a cada rodada o ácido age com menor intensidade, perdendo 1 ponto por rodada até chegar a 0 (ex.: 3 pontos na 1ª rodada causam 2 na 2ª, 1 na 3ª e cessam na 4ª)."
+      ]
+    },
+    "Invisibilidade": {
+      "circulo": 2,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 2",
+      "pagina": "pág. 118",
+      "alcance": "Toque",
+      "duracao": "Permanente (até atacar/conjurar)",
+      "jp": "Nenhuma",
+      "noNivel9": "Pessoa ou objeto invisível permanentemente até atacar ou lançar magia (só pode ser atacado se localização aproximada for conhecida).",
+      "resumo": "Pessoa ou objeto fica totalmente invisível (não pode ser atacado sem localização aproximada conhecida). Dissipa se atacar ou lançar magia.",
+      "descricaoCompleta": [
+        "O alvo desta magia, seja este uma pessoa ou objeto, se torna totalmente invisível. Uma criatura invisível não pode ser atacada, a menos que sua localização aproximada seja conhecida.",
+        "A magia é dissipada se o alvo invisível realizar qualquer tipo de ataque ou lançar uma magia."
+      ]
+    },
+    "Reflexos": {
+      "circulo": 2,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 2",
+      "pagina": "pág. 129",
+      "alcance": "Pessoal",
+      "duracao": "6 turnos",
+      "jp": "Nenhuma",
+      "noNivel9": "Cria 1d4 + 1 reflexos sincronizados por 6 turnos; 1–3 em 1d6 de ataque bem-sucedido atingir uma cópia em vez do conjurador.",
+      "resumo": "Cria 1d4+1 cópias ilusórias sincronizadas. Ataques bem-sucedidos têm 1-3 em 1d6 de acertar um reflexo (que se dissipa) no lugar do conjurador.",
+      "descricaoCompleta": [
+        "A magia cria 1d4+1 reflexos do conjurador, que, como espelhos, agem em perfeita sincronia com ele. Os atacantes não podem distinguir os reflexos do original, podendo atacar uma das imagens ao invés do conjurador verdadeiro.",
+        "Em caso de sucesso no ataque, haverá 1-3 chances em 1d6 do alvo atingido ser o reflexo. Caso o ataque seja direcionado a uma área na qual estejam tanto o conjurador quanto o seu reflexo, essa jogada é dispensada. Um reflexo atingido é imediatamente dissipado."
+      ],
+      "rolagensExtra": [
+        { "dice": "1d4+1", "label": "Rolar 1d4+1 reflexos", "tone": "gema" },
+        { "dice": "1d6", "label": "Acertou reflexo? (1–3 em 1d6)", "tone": "ok" }
+      ]
+    },
+    "Teia": {
+      "circulo": 2,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 2",
+      "pagina": "pág. 132",
+      "alcance": "3 metros",
+      "duracao": "48 turnos",
+      "jp": "Nenhuma (Força Difícil [D] p/ sair)",
+      "noNivel9": "Preenche 3 × 3 × 6 m por 48 turnos; presos só podem tentar Força Difícil (-2) ou queimar em 2 rodadas (1d6 dano/rodada).",
+      "resumo": "Preenche 3×3×6 m com teias grudentas. Quem entra fica enredado (só pode tentar Força Difícil -2 para se soltar). Altamente inflamável: queima em 2 rodadas causando 1d6/rodada.",
+      "descricaoCompleta": [
+        "Teias fibrosas e grudentas preenchem uma área de até 3 × 3 × 6 metros, tornando essa área extremamente difícil de ser atravessada.",
+        "Será considerada enredada qualquer pessoa que entrar numa área preenchida por essa magia, além de não poder realizar nenhuma outra ação física que não seja tentar se desvencilhar da teia."
+      ],
+      "detalhesLista": [
+        "Desvencilhar: para se desvencilhar é necessário ser bem-sucedido em um teste de Força [D] (Difícil, -2).",
+        "Inflamável: a teia é um material altamente inflamável, podendo queimar totalmente em duas rodadas. Criaturas presas na teia recebem 1d6 de dano por rodada."
+      ],
+      "rolagensExtra": [
+        { "dice": "1d6", "label": "Rolar 1d6 (Teia queimando)", "tone": "sangue" }
+      ]
+    },
+    "Bola de Fogo": {
+      "circulo": 3,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 3",
+      "pagina": "pág. 108",
+      "alcance": "72 metros",
+      "duracao": "Instantânea",
+      "jp": "JPD reduz",
+      "noNivel9": "Explosão de 6 m de raio (adaptada ao volume) causando 9d6 de dano (1d6/nível, máx. 10d6); JPD reduz à metade.",
+      "resumo": "Explosão de 6 m de raio causando 1d6 por nível (9d6 no 9º nível; máx 10d6). JPD reduz o dano pela metade.",
+      "danoDados": "9d6",
+      "descricaoCompleta": [
+        "Um projétil semelhante a uma pequena bola de chamas com 20 cm de diâmetro, disparado pelas mãos do conjurador e explodindo em chamas no lugar alvo. O raio da explosão é de 6 metros e o dano é de 1d6 por nível do conjurador (máximo 10d6).",
+        "A explosão é adaptada ao volume disponível. Um sucesso em uma JPD reduz o dano desta magia pela metade. Se memorizada como uma magia de 7º círculo, a explosão pode ser adiada por até 10 minutos."
+      ]
+    },
+    "Imobilizar Pessoas": {
+      "circulo": 3,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 3, Divina 2",
+      "pagina": "pág. 117–118",
+      "alcance": "36 metros",
+      "duracao": "1 turno por nível",
+      "jp": "JPC evita (Difícil p/ 1 alvo)",
+      "noNivel9": "Duração de 9 turnos; paralisa 1d4 pessoas (ou 1 alvo único com JPC Difícil); não afeta mortos-vivos ou criaturas com 13+ DV (4+ DV acima).",
+      "resumo": "Paralisa 1d4 humanoides (JPC evita) ou 1 único alvo com JPC Difícil (-2). Não afeta mortos-vivos nem criaturas com 4+ DV acima do conjurador (13+ DV).",
+      "descricaoCompleta": [
+        "O conjurador escolhe até 1d4 pessoas (humano, semi-humano e humanoides vivos de tamanho grande ou menor) para ficarem imobilizadas sem conseguirem sair do lugar, como se estivessem paralisadas. Uma JPC evita este efeito.",
+        "Também pode escolher uma única pessoa como alvo. Nesse caso, deve realizar uma JPC difícil. Mortos-vivos e alvos com 4 DV a mais que o conjurador não são afetados por esta magia."
+      ],
+      "rolagensExtra": [
+        { "dice": "1d4", "label": "Rolar 1d4 alvos", "tone": "gema" }
+      ]
+    },
+    "Medo": {
+      "circulo": 4,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 4",
+      "pagina": "pág. 120",
+      "alcance": "18 metros",
+      "duracao": "1 rodada/nível",
+      "jp": "JPS nega",
+      "noNivel9": "Duração de 9 rodadas; afetados fogem correndo e têm 1–4 em 1d6 de soltar o que estiverem segurando.",
+      "resumo": "Criaturas no alcance falham em JPS e fogem correndo por toda a duração; 1-4 em 1d6 de soltarem o que estiverem segurando.",
+      "descricaoCompleta": [
+        "Esta magia cria um sentimento aterrorizante nas criaturas dentro de seu alcance. Uma falha na JPS faz as criaturas afetadas saírem correndo por toda a duração da magia.",
+        "Há 1-4 chances em 1d6 de as criaturas soltarem qualquer objeto que estejam segurando."
+      ],
+      "rolagensExtra": [
+        { "dice": "1d6", "label": "Soltou objeto? (1–4 em 1d6)", "tone": "ok" }
+      ]
+    },
+    "Tempestade Glacial": {
+      "circulo": 4,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 4",
+      "pagina": "pág. 134",
+      "alcance": "72 metros",
+      "duracao": "Instantânea",
+      "jp": "JPD reduz",
+      "noNivel9": "Vórtice de 6 m de diâmetro: 1d6 frio na tempestade + 1d6 adicional de granizo até 6 m do centro (2d6 no vórtice); JPD metade.",
+      "resumo": "Vórtice de gelo (6 m de diâmetro) causa 1d6 por frio dentro da tempestade + 1d6 adicional de granizo até 6 m do centro. JPD reduz o dano pela metade.",
+      "danoDados": "1d6",
+      "rollLabel": "Rolar 1d6 (Frio)",
+      "descricaoCompleta": [
+        "Esta magia cria um vórtice cônico de gelo e neve com 6 metros de diâmetro, causando 1d6 de dano por frio a todas as criaturas dentro da tempestade.",
+        "Adicionalmente, a tempestade expele granizo em todas as direções, causando um dano adicional de 1d6 (devido os estilhaços de gelo expelidos) em quem estiver até 6 metros de distância do centro da tempestade. Uma JPD reduz o dano pela metade."
+      ],
+      "rolagensExtra": [
+        { "dice": "1d6", "label": "Rolar 1d6 (Granizo até 6m)", "tone": "sangue" },
+        { "dice": "2d6", "label": "Rolar 2d6 (Frio + Granizo)", "tone": "sangue" }
+      ]
+    },
+    "Teleporte": {
+      "circulo": 5,
+      "tradicao": "Arcana",
+      "tradicaoTexto": "Arcana 5",
+      "pagina": "pág. 133",
+      "alcance": "3 metros",
+      "duracao": "Instantânea",
+      "jp": "JPS nega",
+      "noNivel9": "Transporta conjurador e/ou alvo tocado e equipamentos no mesmo plano sem limite de distância (1d6 pelo conhecimento do local).",
+      "resumo": "Transporta conjurador e/ou alvo tocado no mesmo plano conforme conhecimento do destino (1d6): Exato (1-5), Médio (1-3), Fraco (1-2). Falha pode desviar ou causar queda/morte.",
+      "descricaoCompleta": [
+        "Esta magia transporta o conjurador e/ou outro personagem tocado, junto dos seus equipamentos, até um destino determinado pelo conjurador e sem limite de distância, desde que no mesmo plano de existência.",
+        "Teleporte possui uma chance de ser bem-sucedido e o conhecimento do conjurador sobre o local influencia fortemente o resultado, mas pode produzir resultados catastróficos:",
+        "O alvo desta magia pode realizar uma JPS para negar seus efeitos."
+      ],
+      "detalhesLista": [
+        "Conhecimento Exato (1–5 em 1d6): já esteve no local, conhece detalhadamente ou fez previamente um estudo minucioso do destino.",
+        "Conhecimento Médio (1–3 em 1d6): nunca esteve no local, mas sabe onde fica e como chegar lá, ou estudou por mapas ou outra forma de visualização.",
+        "Conhecimento Fraco (1–2 em 1d6): não sabe onde fica nem como chegar até lá; no máximo ouviu descrições sobre o lugar.",
+        "Sucesso no teste: o teleporte ocorre no nível do solo, sem problemas e no local pretendido.",
+        "Falha — chance de 1–4 em 1d6: destino errado até 1d6+4 km em qualquer direção.",
+        "Falha — chance de 1–2 em 1d6: destino 1d10 × 3 m acima do nível do solo, podendo resultar em dano por queda.",
+        "Falha — chance de 1 em 1d6: destino abaixo do nível do solo, resultando em morte imediata."
+      ],
+      "rolagensExtra": [
+        { "dice": "1d6", "label": "Testar Destino (1d6)", "tone": "gema" },
+        { "dice": "1d6+4", "label": "Desvio (1d6+4 km)", "tone": "sangue" },
+        { "dice": "1d10", "label": "Altura (1d10 × 3m)", "tone": "sangue" }
+      ]
+    }
+  },
+  "personagens": [
+    {
+      "id": "dorgauth",
+      "officialUrl": "https://olddragon.com.br/personagens/7ba5c066-ca91-49c6-a58c-ee05dbed1b37",
+      "nome": "Dorgauth",
+      "nivel": 9,
+      "classe": "Guerreiro",
+      "raca": "Anão",
+      "alinhamento": "Ordeiro",
+      "categoria": "combatentes",
+      "papel": "Vanguarda / Tanque",
+      "aparencia": "Musculoso (Corpo); Cabelos longos (Cabelos); Barba longa (Geral)",
+      "personalidade": "Teimoso (Sobre todo o resto); Distraído (Sobre si mesmo); Tímido (Sobre outras pessoas)",
+      "historico": "Este orgulhoso membro do Clã Lenhadores de Gigantes caiu no mundo das aventuras ao apostar com seu irmão quem mataria mais monstros por um ano. O vencedor levaria o machado ancestral do avô. Nas suas contas, ele está a 27 monstros de ganhar...",
+      "atributos": {
+        "FOR": { "val": 15, "mod": 2 },
+        "DES": { "val": 12, "mod": 0 },
+        "CON": { "val": 14, "mod": 1 },
+        "INT": { "val": 10, "mod": 0 },
+        "SAB": { "val": 9, "mod": 0 },
+        "CAR": { "val": 9, "mod": 0 }
+      },
+      "ca": { "total": 15, "des": 0, "armadura": 5, "escudo": 0 },
+      "pv": { "total": 59, "con": 1 },
+      "ba": { "base": 9, "for": 2, "des": 0, "bac": 11, "bad": 9 },
+      "jp": {
+        "base": 11,
+        "jpd": { "total": 11, "rc": 0, "atr": 0, "nota": "" },
+        "jpc": { "total": 13, "rc": 1, "atr": 1, "nota": "Vigoroso +1" },
+        "jps": { "total": 11, "rc": 0, "atr": 0, "nota": "" }
+      },
+      "carga": { "max": 20, "atual": 9 },
+      "movimento": { "base": 6, "atual": 6 },
+      "xp": { "atual": 53000, "proximo": 100000 },
+      "moedas": { "po": 10, "pp": 0, "pc": 0 },
+      "ataques": [
+        {
+          "nome": "Machado",
+          "atq": 2,
+          "ba": 11,
+          "tipo": "bac",
+          "dano": "1d8+4",
+          "obs": "Arma Média, Cortante. Dano: 1d8 + 2 (FOR) + 2 (Maestria em Arma). Ataque Extra (2×/rodada). Contra Orcs, Ogros e Hobgoblins: Ataque Fácil (+2)."
+        }
+      ],
+      "equipamentos": [
+        { "nome": "Machado", "qtd": 1, "carga": 2, "tipo": "arma", "desc": "Arma Média, Cortante (1d8)." },
+        { "nome": "Armadura de Placas", "qtd": 1, "carga": 3, "tipo": "armadura", "caBonus": 5, "desc": "Armadura Pesada de metal (+5 CA)." },
+        { "nome": "Mochila", "qtd": 1, "carga": 0, "tipo": "recipiente", "mochilaBonus": 5, "desc": "Adiciona +5 à Carga Máxima e comporta até 400 moedas." },
+        { "nome": "Coberta de Inverno", "qtd": 1, "carga": 1, "tipo": "item", "desc": "Lã grossa e peles (2 × 2 metros)." },
+        { "nome": "Odre de cerveja", "qtd": 1, "carga": 0.5, "tipo": "item", "desc": "Odre de couro com 1 litro." },
+        { "nome": "Tocha", "qtd": 2, "carga": 0.5, "tipo": "consumivel", "desc": "Ilumina 9 m por 1 hora (4,5 m no chão). Acesa causa 1d6 de dano." },
+        { "nome": "Ração de viagem", "qtd": 3, "carga": 0.5, "tipo": "consumivel", "desc": "Ração diária de viagem para 1 pessoa." }
+      ],
+      "habilidadesRaca": [
+        { "nome": "Infravisão: 18 metros", "desc": "Enxerga calor de seres vivos na escuridão total até 18 m (não lê letras/números; desativada por qualquer fonte de luz maior que lua/estrelas)." },
+        { "nome": "Mineradores", "desc": "Detecta anomalias em pedra, armadilhas em cavernas e fossos escondidos: 1 em 1d6 passivamente, ou 1-2 em 1d6 procurando ativamente.", "roll": { "dado": 6, "alvo": 2, "label": "Rolar Mineradores (1-2/1d6)" } },
+        { "nome": "Vigoroso", "desc": "Bônus de +1 em qualquer Jogada de Proteção de Constituição (JPC) — já somado na ficha." },
+        { "nome": "Armas grandes", "desc": "Anões usam apenas armas médias e pequenas; armas grandes forjadas como item racial anão contam como médias." },
+        { "nome": "Inimigos", "desc": "Ataques contra orcs, ogros e hobgoblins são sempre Ataques Fáceis (+2)." }
+      ],
+      "habilidadesClasse": [
+        { "nome": "Aparar (1º Nível)", "desc": "Após ser atingido por um ataque físico (de criatura Grande ou menor) e antes da rolagem de dano, sacrifica escudo ou arma portada para absorver todo o dano (item comum fica inutilizado)." },
+        { "nome": "Maestria em Arma (1º / 3º Nível)", "desc": "Maestria escolhida: Machado e Martelo (+2 no dano, já somado no Machado)." },
+        { "nome": "Ataque Extra (6º Nível)", "desc": "Realiza um 2º ataque na mesma rodada, em sequência e com a mesma BA, usando arma em que possua maestria." }
+      ],
+      "idiomas": ["Comum", "Anão"]
+    },
+    {
+      "id": "eledriel",
+      "officialUrl": "https://olddragon.com.br/personagens/b6396b31-a0e6-4e0c-8a59-69ddad751980",
+      "nome": "Eledriel",
+      "nivel": 9,
+      "classe": "Clérigo",
+      "raca": "Elfo",
+      "alinhamento": "Ordeiro",
+      "categoria": "conjuradores",
+      "papel": "Cura, Proteção & Milagres",
+      "aparencia": "Linda (Corpo); Cabelos longos (Cabelos); Jovem (Geral)",
+      "personalidade": "Otimista (Sobre todo o resto); Alerta (Sobre si mesmo); Gentil (Sobre outras pessoas)",
+      "historico": "Esta sacerdotisa cresceu em uma região de conflitos entre o povo élfico e os orcs. Aprendeu a ser uma curandeira de batalha, mas acabou tendo que entrar também para combater. Seu pai então a orientou a buscar sabedoria no mundo exterior para um dia regressar e ajudar seu povo a vencer a guerra.",
+      "atributos": {
+        "FOR": { "val": 14, "mod": 1 },
+        "DES": { "val": 12, "mod": 0 },
+        "CON": { "val": 9, "mod": 0 },
+        "INT": { "val": 9, "mod": 0 },
+        "SAB": { "val": 15, "mod": 2 },
+        "CAR": { "val": 10, "mod": 0 }
+      },
+      "ca": { "total": 16, "des": 0, "armadura": 5, "escudo": 1 },
+      "pv": { "total": 40, "con": 0 },
+      "ba": { "base": 5, "for": 1, "des": 0, "bac": 6, "bad": 5 },
+      "jp": {
+        "base": 9,
+        "jpd": { "total": 10, "rc": 1, "atr": 0, "nota": "Graciosos +1" },
+        "jpc": { "total": 9, "rc": 0, "atr": 0, "nota": "" },
+        "jps": { "total": 11, "rc": 0, "atr": 2, "nota": "M.SAB +2" }
+      },
+      "carga": { "max": 19, "atual": 10 },
+      "movimento": { "base": 9, "atual": 9 },
+      "xp": { "atual": 53000, "proximo": 94000 },
+      "moedas": { "po": 10, "pp": 0, "pc": 0 },
+      "ataques": [
+        {
+          "nome": "Maça",
+          "atq": 1,
+          "ba": 6,
+          "tipo": "bac",
+          "dano": "1d8+1",
+          "obs": "Arma Média, Impactante. Clérigos só podem usar armas impactantes."
+        }
+      ],
+      "equipamentos": [
+        { "nome": "Maça", "qtd": 1, "carga": 2, "tipo": "arma", "desc": "Arma Média, Impactante (1d8)." },
+        { "nome": "Escudo", "qtd": 1, "carga": 1, "tipo": "escudo", "caBonus": 1, "desc": "Madeira, mão exclusiva (+1 CA)." },
+        { "nome": "Armadura de Placas", "qtd": 1, "carga": 3, "tipo": "armadura", "caBonus": 5, "desc": "Armadura Pesada de metal (+5 CA)." },
+        { "nome": "Poção Cura", "qtd": 6, "carga": 0.25, "tipo": "consumivel", "cura": "1d8+1", "desc": "Restaura 1d8+1 PV quando ingerida por completo." },
+        { "nome": "Mochila", "qtd": 1, "carga": 0, "tipo": "recipiente", "mochilaBonus": 5, "desc": "Adiciona +5 à Carga Máxima e comporta até 400 moedas." },
+        { "nome": "Símbolo divino", "qtd": 1, "carga": 0.5, "tipo": "item", "desc": "Usado para conjuração e Afastar Mortos-Vivos." },
+        { "nome": "Água Benta", "qtd": 2, "carga": 0.5, "tipo": "consumivel", "dano": "1d6", "desc": "Frasco 500 ml. Causa 1d6 de dano ácido em mortos-vivos e demônios." },
+        { "nome": "Ração de viagem", "qtd": 3, "carga": 0.5, "tipo": "consumivel", "desc": "Ração diária de viagem para 1 pessoa." }
+      ],
+      "habilidadesRaca": [
+        { "nome": "Infravisão: 18 metros", "desc": "Enxerga calor na escuridão total até 18 m (não permite ler textos)." },
+        { "nome": "Percepção Natural", "desc": "Detecta portas secretas a até 6 m: 1 em 1d6 passivamente, ou 1-2 em 1d6 procurando.", "roll": { "dado": 6, "alvo": 2, "label": "Rolar Percepção (1-2/1d6)" } },
+        { "nome": "Graciosos", "desc": "Bônus de +1 em qualquer teste de JPD (já somado na ficha)." },
+        { "nome": "Arma Racial", "desc": "Familiaridade élfica com arcos (+1 de dano com arcos; Clérigo é restrito a armas impactantes)." },
+        { "nome": "Imunidades", "desc": "Imune a efeitos/magias de sono e à paralisia causada por Ghoul." }
+      ],
+      "habilidadesClasse": [
+        { "nome": "Magias Divinas (1º Nível)", "desc": "Reza diariamente para preparar magias divinas: base 3/3/2/2/1 + bônus de SAB 15 (+1 de 1º, +1 de 2º) = 4/4/2/2/1 por dia." },
+        { "nome": "Afastar Mortos-Vivos (1º / 3º Nível)", "desc": "2×/dia (3º nível+): todos os mortos-vivos a até 18 m fazem Teste de Moral (+1 no dado por nível 3+) no fim da rodada ou fogem. Dois dados iguais (4-4, 5-5, 6-6) no fracasso reduzem a pó!", "usesPerDay": 2 },
+        { "nome": "Cura Milagrosa (1º / 6º Nível)", "desc": "Troca qualquer magia memorizada por Curar Ferimentos de 1º círculo (1d8 PV) ou de 3º círculo (2d8 PV, disponível a partir do 6º nível)." }
+      ],
+      "magias": {
+        "tipo": "Divina",
+        "slots": { "1": 4, "2": 4, "3": 2, "4": 2, "5": 1 },
+        "lista": {
+          "1": ["Arma Abençoada", "Constrição", "Luz", "Santuário"],
+          "2": ["Abençoar", "Ajuda", "Bom Fruto", "Silêncio"],
+          "3": ["Oração", "Roupa Encantada"],
+          "4": ["Adivinhação", "Dissipar Magia"],
+          "5": ["Reviver Mortos"]
+        }
+      },
+      "idiomas": ["Comum", "Élfico"]
+    },
+    {
+      "id": "evendur",
+      "officialUrl": "https://olddragon.com.br/personagens/f9d420d0-0415-4bc7-9fb2-b0904d071578",
+      "nome": "Evendur",
+      "nivel": 9,
+      "classe": "Guerreiro",
+      "raca": "Humano",
+      "alinhamento": "Neutro",
+      "categoria": "combatentes",
+      "papel": "Combatente Versátil / Espadachim",
+      "aparencia": "Bonito (Corpo); Cabelos curtos (Cabelos); Barba fechada (Geral)",
+      "personalidade": "Humilde (Sobre todo o resto); Calmo (Sobre si mesmo); Extrovertido (Sobre outras pessoas)",
+      "historico": "Filho de um ferreiro das montanhas do norte de Valansia, Evendur aprendeu desde cedo o valor da honra e força em batalha. Depois de perder seu grupo de amigos, vagou até conhecer Dorgauth, o anão guerreiro, que se tornou seu irmão-em-armas e o incentivou a viver e ganhar glórias para honrar seus amigos mortos.",
+      "atributos": {
+        "FOR": { "val": 15, "mod": 2 },
+        "DES": { "val": 14, "mod": 1 },
+        "CON": { "val": 12, "mod": 0 },
+        "INT": { "val": 10, "mod": 0 },
+        "SAB": { "val": 9, "mod": 0 },
+        "CAR": { "val": 9, "mod": 0 }
+      },
+      "ca": { "total": 16, "des": 1, "armadura": 5, "escudo": 0 },
+      "pv": { "total": 50, "con": 0 },
+      "ba": { "base": 9, "for": 2, "des": 1, "bac": 11, "bad": 10 },
+      "jp": {
+        "base": 11,
+        "jpd": { "total": 12, "rc": 0, "atr": 1, "nota": "" },
+        "jpc": { "total": 12, "rc": 1, "atr": 0, "nota": "Adaptabilidade +1" },
+        "jps": { "total": 11, "rc": 0, "atr": 0, "nota": "" }
+      },
+      "carga": { "max": 20, "atual": 10 },
+      "movimento": { "base": 9, "atual": 9 },
+      "xp": { "atual": 58297, "proximo": 100000 },
+      "moedas": { "po": 10, "pp": 0, "pc": 0 },
+      "ataques": [
+        {
+          "nome": "Espada Longa",
+          "atq": 2,
+          "ba": 11,
+          "tipo": "bac",
+          "dano": "1d8+4",
+          "obs": "Arma Média, Cortante. Dano: 1d8 + 2 (FOR) + 2 (Maestria). Ataque Extra (2×/rodada)."
+        },
+        {
+          "nome": "Espada Curta",
+          "atq": 2,
+          "ba": 11,
+          "tipo": "bac",
+          "dano": "1d6+4",
+          "obs": "Arma Pequena, Cortante. Dano: 1d6 + 2 (FOR) + 2 (Maestria). Ataque Extra (2×/rodada)."
+        }
+      ],
+      "equipamentos": [
+        { "nome": "Espada Longa", "qtd": 1, "carga": 2, "tipo": "arma", "desc": "Arma Média, Cortante (1d8)." },
+        { "nome": "Espada Curta", "qtd": 1, "carga": 1, "tipo": "arma", "desc": "Arma Pequena, Cortante (1d6)." },
+        { "nome": "Armadura de Placas", "qtd": 1, "carga": 3, "tipo": "armadura", "caBonus": 5, "desc": "Armadura Pesada de metal (+5 CA)." },
+        { "nome": "Mochila", "qtd": 1, "carga": 0, "tipo": "recipiente", "mochilaBonus": 5, "desc": "Adiciona +5 à Carga Máxima e comporta até 400 moedas." },
+        { "nome": "Corda de Cânhamo", "qtd": 1, "carga": 2, "tipo": "item", "desc": "15 metros; suporta erguer até 250 kg." },
+        { "nome": "Pederneira", "qtd": 1, "carga": 0, "tipo": "item", "desc": "Gera faíscas para acender fogueiras e tochas." },
+        { "nome": "Tocha", "qtd": 2, "carga": 0.5, "tipo": "consumivel", "desc": "Ilumina 9 m por 1 hora (4,5 m no chão). Acesa causa 1d6 de dano." },
+        { "nome": "Ração de viagem", "qtd": 3, "carga": 0.5, "tipo": "consumivel", "desc": "Ração diária de viagem para 1 pessoa." }
+      ],
+      "habilidadesRaca": [
+        { "nome": "Infravisão: 0 metros", "desc": "Humanos não possuem infravisão." },
+        { "nome": "Aprendizado", "desc": "Recebe um bônus de +10% sobre toda experiência (XP) recebida." },
+        { "nome": "Adaptabilidade", "desc": "Recebe +1 em uma JP à escolha (alocado em JPC na ficha)." }
+      ],
+      "habilidadesClasse": [
+        { "nome": "Aparar (1º Nível)", "desc": "Após ser atingido por ataque físico (criatura Grande ou menor) e antes do dano, sacrifica escudo ou arma portada para absorver todo o dano (item comum fica inutilizado)." },
+        { "nome": "Maestria em Arma (1º / 3º Nível)", "desc": "Bônus de +2 no dano com Espada Longa e Espada Curta (já somado)." },
+        { "nome": "Ataque Extra (6º Nível)", "desc": "Realiza um 2º ataque na mesma rodada, em sequência e com a mesma BA, com arma de maestria." }
+      ],
+      "idiomas": ["Comum", "Anão"]
+    },
+    {
+      "id": "isiscarus",
+      "officialUrl": "https://olddragon.com.br/personagens/4ed4be06-c0ae-4716-86bc-a2c91a5184fe",
+      "nome": "Isiscarus",
+      "nivel": 9,
+      "classe": "Ladrão",
+      "raca": "Halfling",
+      "alinhamento": "Ordeiro",
+      "categoria": "especialista",
+      "papel": "Batedor, Armadilhas & Ataque Furtivo",
+      "aparencia": "Franzino (Corpo); Lindo (Cabelos); Barbicha (Geral)",
+      "personalidade": "Galanteador (Sobre todo o resto); Agitado (Sobre si mesmo); Extrovertido (Sobre outras pessoas)",
+      "historico": "Oriundo de um enorme clã circense, Isiscarus tornou-se um exímio atirador de facas. Mas, como seu desejo de conhecer o mundo e ficar rico era maior que um circo que mal saía do reino, ele deixou seu ofício para ganhar glória e dinheiro – de preferência às custas dos outros.",
+      "atributos": {
+        "FOR": { "val": 12, "mod": 0 },
+        "DES": { "val": 15, "mod": 2 },
+        "CON": { "val": 9, "mod": 0 },
+        "INT": { "val": 9, "mod": 0 },
+        "SAB": { "val": 14, "mod": 1 },
+        "CAR": { "val": 10, "mod": 0 }
+      },
+      "ca": { "total": 15, "des": 2, "armadura": 3, "escudo": 0 },
+      "pv": { "total": 30, "con": 0 },
+      "ba": { "base": 5, "for": 0, "des": 2, "bac": 5, "bad": 7 },
+      "jp": {
+        "base": 11,
+        "jpd": { "total": 13, "rc": 0, "atr": 2, "nota": "" },
+        "jpc": { "total": 11, "rc": 0, "atr": 0, "nota": "" },
+        "jps": { "total": 13, "rc": 1, "atr": 1, "nota": "Destemidos +1" }
+      },
+      "carga": { "max": 17, "atual": 9 },
+      "movimento": { "base": 6, "atual": 6 },
+      "xp": { "atual": 52724, "proximo": 88000 },
+      "moedas": { "po": 10, "pp": 0, "pc": 0 },
+      "ataques": [
+        {
+          "nome": "Adaga (Corpo a Corpo)",
+          "atq": 1,
+          "ba": 5,
+          "tipo": "bac",
+          "dano": "1d4",
+          "furtivoMult": 3,
+          "obs": "Arma Pequena, Perfurante. Em Ataque Furtivo (6º+ nível): Ataque Muito Fácil (+5) e dano ×3 (crítico dobra após o ×3)."
+        },
+        {
+          "nome": "Adaga (Arremesso 9 m)",
+          "atq": 1,
+          "ba": 7,
+          "tipo": "bad",
+          "dano": "1d4",
+          "arremessoHalfling": true,
+          "obs": "Bons de Mira (Halfling): ataque à distância com arma de arremesso é sempre Ataque Fácil (+2 além do BAD +7)."
+        }
+      ],
+      "equipamentos": [
+        { "nome": "Adaga", "qtd": 2, "carga": 1, "tipo": "arma", "desc": "2 adagas (1d4; Arremesso 9 m)." },
+        { "nome": "Armadura de Couro Batido", "qtd": 1, "carga": 2, "tipo": "armadura", "caBonus": 3, "desc": "Armadura de Couro (+3 CA). Permite Talentos de Ladrão." },
+        { "nome": "Mochila", "qtd": 1, "carga": 0, "tipo": "recipiente", "mochilaBonus": 5, "desc": "Adiciona +5 à Carga Máxima e comporta até 400 moedas." },
+        { "nome": "Corda de Cânhamo", "qtd": 1, "carga": 2, "tipo": "item", "desc": "15 metros; suporta erguer até 250 kg." },
+        { "nome": "Ferramentas de Ladrão", "qtd": 1, "carga": 0.5, "tipo": "item", "desc": "Chave, pinça, martelo e serra. Sem elas o tempo para Armadilha/Arrombar dobra." },
+        { "nome": "Tocha", "qtd": 2, "carga": 0.5, "tipo": "consumivel", "desc": "Ilumina 9 m por 1 hora (4,5 m no chão)." },
+        { "nome": "Ração de viagem", "qtd": 3, "carga": 0.5, "tipo": "consumivel", "desc": "Ração diária de viagem para 1 pessoa." }
+      ],
+      "talentos": [
+        { "nome": "Armadilha", "alvo": 4, "tempo": "1d3 turnos", "mestre": true, "desc": "1º teste para encontrar; 2º teste para desarmar. Falha impede nova tentativa nesta armadilha até subir de nível." },
+        { "nome": "Arrombar", "alvo": 3, "tempo": "1d4 turnos", "mestre": false, "desc": "Destranca fechaduras e cadeados silenciosamente. Falha impede nova tentativa nesta fechadura até subir de nível." },
+        { "nome": "Escalar", "alvo": 3, "tempo": "movimento total/rodada", "mestre": false, "desc": "Escala superfícies lisas/escorregadias ou >90° sem penalidade usando armadura leve. Falha: cai da metade da altura (1d6 por 5 m)." },
+        { "nome": "Furtividade", "alvo": 5, "tempo": "—", "mestre": true, "desc": "Esconder nas sombras (1º teste) e andar em silêncio (2º teste). Já inclui +1 racial de Furtivos." },
+        { "nome": "Punga", "alvo": 4, "tempo": "—", "mestre": true, "desc": "Retirar pequenos objetos. Resultado > dobro (5 ou 6) desmascara; -1 a cada 3 níveis do alvo acima do 5º." },
+        { "nome": "Ouvir Ruídos", "alvo": 4, "tempo": "fora de combate", "mestre": true, "desc": "Em ambiente silencioso, ouve atrás de portas ou aproximação (6º–9º nível: 1-4 em 1d6)." }
+      ],
+      "habilidadesRaca": [
+        { "nome": "Infravisão: 0 metros", "desc": "Halflings não possuem infravisão." },
+        { "nome": "Furtivos", "desc": "Esconde-se naturalmente com 1-2 em 1d6 e recebe +1 permanente no talento Furtividade (já aplicado)." },
+        { "nome": "Destemidos", "desc": "Bônus de +1 em qualquer teste de JPS (já somado na ficha)." },
+        { "nome": "Bons de Mira", "desc": "Qualquer ataque à distância com arma de arremesso é considerado Ataque Fácil (+2)." },
+        { "nome": "Pequenos", "desc": "Todos os ataques de criaturas Grandes ou maiores contra o halfling são considerados Ataques Difíceis (-2)." },
+        { "nome": "Restrições", "desc": "Usa apenas armaduras de couro (salvo feitas sob medida) e armas pequenas ou médias (médias exigem duas mãos)." }
+      ],
+      "habilidadesClasse": [
+        { "nome": "Ataque Furtivo (1º / 6º Nível)", "desc": "Atacar após se aproximar furtivamente concede Ataque Muito Fácil (+5) e dano multiplicado por 3 no 6º–9º nível (crítico dobra após o ×3)." },
+        { "nome": "Ouvir Ruídos (1º / 6º Nível)", "desc": "Chance de 1-4 em 1d6 fora de combate para ouvir ruídos atrás de portas ou movimentos." },
+        { "nome": "Talentos de Ladrão", "desc": "Testados em 1d6 (sucesso <= valor do talento): Armadilha 1-4, Arrombar 1-3, Escalar 1-3, Furtividade 1-5, Punga 1-4." }
+      ],
+      "idiomas": ["Comum", "Halfling"]
+    },
+    {
+      "id": "melina",
+      "officialUrl": "https://olddragon.com.br/personagens/f26bba7b-c03d-4037-baee-f8cb5c09a3a9",
+      "nome": "Melina",
+      "nivel": 9,
+      "classe": "Mago",
+      "raca": "Humano",
+      "alinhamento": "Neutro",
+      "categoria": "conjuradores",
+      "papel": "Magia Arcana, Área & Utilidade",
+      "aparencia": "Franzina (Corpo); Cabelos longos (Cabelos); Morena (Geral)",
+      "personalidade": "Idealista (Sobre todo o resto); Indecisa (Sobre si mesmo); Excêntrica (Sobre outras pessoas)",
+      "historico": "Criada em um orfanato, Melina cresceu acreditando ser uma órfã até que seu pai a encontrou e a levou para sua torre, onde ensinou-lhe os princípios básicos das artes arcanas. Certa vez, aventureiros invadiram a torre de seu mestre e o mataram, e ela fugiu para tentar encontrar um melhor sentido para sua vida.",
+      "atributos": {
+        "FOR": { "val": 9, "mod": 0 },
+        "DES": { "val": 14, "mod": 1 },
+        "CON": { "val": 12, "mod": 0 },
+        "INT": { "val": 15, "mod": 2 },
+        "SAB": { "val": 9, "mod": 0 },
+        "CAR": { "val": 10, "mod": 0 }
+      },
+      "ca": { "total": 11, "des": 1, "armadura": 0, "escudo": 0 },
+      "pv": { "total": 20, "con": 0 },
+      "ba": { "base": 3, "for": 0, "des": 1, "bac": 3, "bad": 4 },
+      "jp": {
+        "base": 7,
+        "jpd": { "total": 9, "rc": 1, "atr": 1, "nota": "Adaptabilidade +1" },
+        "jpc": { "total": 7, "rc": 0, "atr": 0, "nota": "" },
+        "jps": { "total": 7, "rc": 0, "atr": 0, "nota": "" }
+      },
+      "carga": { "max": 17, "atual": 6 },
+      "movimento": { "base": 9, "atual": 9 },
+      "xp": { "atual": 58297, "proximo": 106000 },
+      "moedas": { "po": 10, "pp": 0, "pc": 0 },
+      "ataques": [
+        {
+          "nome": "Adaga (Corpo / Arremesso 9 m)",
+          "atq": 1,
+          "ba": 3,
+          "bad": 4,
+          "tipo": "ambos",
+          "dano": "1d4",
+          "obs": "Arma Pequena, Perfurante. BAC +3 / BAD +4."
+        },
+        {
+          "nome": "Bordão/Cajado",
+          "atq": 1,
+          "ba": 3,
+          "tipo": "bac",
+          "dano": "1d4",
+          "obs": "Arma Pequena, Madeira, Impactante, Duas Mãos."
+        }
+      ],
+      "equipamentos": [
+        { "nome": "Adaga", "qtd": 1, "carga": 1, "tipo": "arma", "desc": "Arma Pequena, Perfurante, Arremesso 9 m (1d4)." },
+        { "nome": "Bordão/Cajado", "qtd": 1, "carga": 1, "tipo": "arma", "desc": "Arma Pequena, Madeira, Impactante, Duas Mãos (1d4)." },
+        { "nome": "Grimório", "qtd": 1, "carga": 1, "tipo": "item", "desc": "Livro de 128 folhas com suas magias arcanas; essencial para memorização." },
+        { "nome": "Mochila", "qtd": 1, "carga": 0, "tipo": "recipiente", "mochilaBonus": 5, "desc": "Adiciona +5 à Carga Máxima e comporta até 400 moedas." },
+        { "nome": "Pena e Tinta", "qtd": 1, "carga": 0, "tipo": "item", "desc": "Frasco 30 ml e pena para escrita." },
+        { "nome": "Tocha", "qtd": 3, "carga": 0.5, "tipo": "consumivel", "desc": "Ilumina 9 m por 1 hora (4,5 m no chão)." },
+        { "nome": "Ração de viagem", "qtd": 3, "carga": 0.5, "tipo": "consumivel", "desc": "Ração diária de viagem para 1 pessoa." }
+      ],
+      "habilidadesRaca": [
+        { "nome": "Infravisão: 0 metros", "desc": "Humanos não possuem infravisão." },
+        { "nome": "Aprendizado", "desc": "Bônus de +10% sobre toda experiência (XP) recebida." },
+        { "nome": "Adaptabilidade", "desc": "Bônus de +1 em uma JP à escolha (alocado em JPD na ficha)." }
+      ],
+      "habilidadesClasse": [
+        { "nome": "Magias Arcanas (1º Nível)", "desc": "Estuda o grimório diariamente: base 3/3/2/2/1 + bônus INT 15 (+1 de 1º, +1 de 2º) = 4/4/2/2/1 slots por dia. Não pode usar armaduras nem escudos." },
+        { "nome": "Ler Magias (1º Nível)", "desc": "9×/dia (1/nível): decifra e lê inscrições mágicas em qualquer lugar, mesmo sem entender a mensagem, identificando qual magia está escrita (não identifica propriedades de item mágico nem é necessária para lançar magias escritas).", "usesPerDay": 9 },
+        { "nome": "Detectar Magias (1º Nível)", "desc": "9×/dia (1/nível): concentrando-se por 1d4 rodadas (6º+ nível), percebe tênue aura mágica em lugares, pessoas ou coisas até 36 m (9m + 3m/nível), sem identificar qual magia, poder ou efeito específico.", "usesPerDay": 9 }
+      ],
+      "magias": {
+        "tipo": "Arcana",
+        "slots": { "1": 4, "2": 4, "3": 2, "4": 2, "5": 1 },
+        "lista": {
+          "1": ["Enfeitiçar Pessoas", "Escudo Arcano", "Mãos Flamejantes", "Mísseis Mágicos", "Sono"],
+          "2": ["Flecha Ácida", "Invisibilidade", "Reflexos", "Teia"],
+          "3": ["Bola de Fogo", "Imobilizar Pessoas"],
+          "4": ["Medo", "Tempestade Glacial"],
+          "5": ["Teleporte"]
+        }
+      },
+      "idiomas": ["Comum", "Élfico", "Anão", "Halfling"]
+    },
+    {
+      "id": "veltan",
+      "officialUrl": "https://olddragon.com.br/personagens/2b675e22-42b1-4795-a9b2-9bc9fe2eefff",
+      "nome": "Veltan",
+      "nivel": 9,
+      "classe": "Guerreiro",
+      "raca": "Elfo",
+      "alinhamento": "Ordeiro",
+      "categoria": "combatentes",
+      "papel": "Arqueiro de Elite / Escaramuçador",
+      "aparencia": "Alto (Corpo); Cabelos longos (Cabelos); Jovem (Geral)",
+      "personalidade": "Excêntrico (Sobre todo o resto); Calmo (Sobre si mesmo); Desconfiado (Sobre outras pessoas)",
+      "historico": "Veltan era apenas um aprendiz de arqueiro em uma comunidade imersa em conflitos com orcs. Em uma emboscada, seu mestre foi atingido pedindo que Veltan cuidasse de sua filha. Hoje, Veltan cumpre com sua promessa aventurando-se junto de Eledriel, sua protegida.",
+      "atributos": {
+        "FOR": { "val": 14, "mod": 1 },
+        "DES": { "val": 15, "mod": 2 },
+        "CON": { "val": 12, "mod": 0 },
+        "INT": { "val": 10, "mod": 0 },
+        "SAB": { "val": 9, "mod": 0 },
+        "CAR": { "val": 9, "mod": 0 }
+      },
+      "ca": { "total": 17, "des": 2, "armadura": 5, "escudo": 0 },
+      "pv": { "total": 50, "con": 0 },
+      "ba": { "base": 9, "for": 1, "des": 2, "bac": 10, "bad": 11 },
+      "jp": {
+        "base": 11,
+        "jpd": { "total": 14, "rc": 1, "atr": 2, "nota": "Graciosos +1" },
+        "jpc": { "total": 11, "rc": 0, "atr": 0, "nota": "" },
+        "jps": { "total": 11, "rc": 0, "atr": 0, "nota": "" }
+      },
+      "carga": { "max": 19, "atual": 10 },
+      "movimento": { "base": 9, "atual": 9 },
+      "xp": { "atual": 53000, "proximo": 100000 },
+      "moedas": { "po": 10, "pp": 0, "pc": 0 },
+      "ataques": [
+        {
+          "nome": "Arco Longo + Flecha de Guerra",
+          "atq": 2,
+          "ba": 11,
+          "tipo": "bad",
+          "dano": "1d8+3",
+          "municao": "Flecha de Guerra",
+          "obs": "Arma Grande, Disparo (45 m), Duas Mãos. Dano: 1d8 (Flecha de Guerra) + 2 (Maestria em Arma) + 1 (Arma Racial Élfica). Ataque Extra (2 disparos/rodada). Não soma FOR em disparo."
+        },
+        {
+          "nome": "Espada Curta",
+          "atq": 2,
+          "ba": 10,
+          "tipo": "bac",
+          "dano": "1d6+3",
+          "obs": "Arma Pequena, Cortante. Dano: 1d6 + 1 (FOR) + 2 (Maestria em Arma). Ataque Extra (2×/rodada)."
+        }
+      ],
+      "equipamentos": [
+        { "nome": "Arco Longo", "qtd": 1, "carga": 3, "tipo": "arma", "desc": "Arma Grande, Disparo (45 m), Duas Mãos." },
+        { "nome": "Flecha de Guerra", "qtd": 24, "carga": 0, "tipo": "municao", "desc": "Dano 1d8 Perfurante. Munições (#) não somam carga." },
+        { "nome": "Espada Curta", "qtd": 1, "carga": 1, "tipo": "arma", "desc": "Arma Pequena, Cortante (1d6)." },
+        { "nome": "Armadura de Placas", "qtd": 1, "carga": 3, "tipo": "armadura", "caBonus": 5, "desc": "Armadura Pesada de metal (+5 CA)." },
+        { "nome": "Mochila", "qtd": 1, "carga": 0, "tipo": "recipiente", "mochilaBonus": 5, "desc": "Adiciona +5 à Carga Máxima e comporta até 400 moedas." },
+        { "nome": "Aljava", "qtd": 1, "carga": 0.5, "tipo": "item", "desc": "Rígida de couro para até 40 flechas (comporta até 150 moedas)." },
+        { "nome": "Manto", "qtd": 1, "carga": 0.5, "tipo": "item", "desc": "Tecido de lã grossa e resistente para viagens." },
+        { "nome": "Saco de Dormir", "qtd": 1, "carga": 0.5, "tipo": "item", "desc": "Para uma pessoa P ou M." },
+        { "nome": "Ração de viagem", "qtd": 3, "carga": 0.5, "tipo": "consumivel", "desc": "Ração diária de viagem para 1 pessoa." }
+      ],
+      "habilidadesRaca": [
+        { "nome": "Infravisão: 18 metros", "desc": "Enxerga calor na escuridão total até 18 m (não lê letras/números)." },
+        { "nome": "Percepção Natural", "desc": "Detecta portas secretas a até 6 m: 1 em 1d6 passivamente, ou 1-2 em 1d6 procurando.", "roll": { "dado": 6, "alvo": 2, "label": "Rolar Percepção (1-2/1d6)" } },
+        { "nome": "Graciosos", "desc": "Bônus de +1 em qualquer teste de JPD (já somado na ficha)." },
+        { "nome": "Arma Racial", "desc": "Bônus de +1 no dano à distância com arcos (já somado nas Flechas de Guerra)." },
+        { "nome": "Imunidades", "desc": "Imune a efeitos/magias de sono e à paralisia causada por Ghoul." }
+      ],
+      "habilidadesClasse": [
+        { "nome": "Aparar (1º Nível)", "desc": "Após ser atingido por ataque físico (criatura Grande ou menor) e antes do dano, sacrifica escudo ou arma portada para absorver todo o dano (item comum fica inutilizado)." },
+        { "nome": "Maestria em Arma (1º / 3º Nível)", "desc": "Bônus de +2 no dano com Arco Longo e Espada Curta (já somado)." },
+        { "nome": "Ataque Extra (6º Nível)", "desc": "Realiza um 2º ataque na mesma rodada, em sequência e com a mesma BA, com arma de maestria." }
+      ],
+      "idiomas": ["Comum", "Élfico"]
+    }
+  ]
+}

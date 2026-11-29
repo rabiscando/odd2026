@@ -1,0 +1,13 @@
+{
+  "name": "odd2026-sync",
+  "version": "1.0.0",
+  "description": "Servidor Node.js de sincronização em tempo real para Old Dragon Day 2026",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

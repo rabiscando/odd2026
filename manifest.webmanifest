@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Old Dragon Day 2026",
   "short_name": "ODD 2026",
-  "description": "Fichas sincronizadas, Escudo do Mestre e Livro I para Old Dragon 2ª Edição com múltiplas mesas.",
+  "description": "Fichas sincronizadas e Escudo do Mestre para Old Dragon 2ª Edição com múltiplas mesas e link para o SRD oficial.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
@@ -35,11 +35,6 @@
       "name": "Grupo de Aventureiros",
       "short_name": "Grupo",
       "url": "./personagens/index.html"
-    },
-    {
-      "name": "Livro I (OD2)",
-      "short_name": "Livro I",
-      "url": "./livro-regras/index.html"
     }
   ]
 }

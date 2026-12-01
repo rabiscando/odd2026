@@ -9,7 +9,7 @@ Este repositório contém **apenas os arquivos necessários para a execução da
 - **Multi-mesas isoladas (`?mesa=CODIGO`):** cada Mestre cria uma mesa com senha própria e recebe um código único de 6 caracteres e link de convite para os jogadores.
 - **Apresentação & Hub do Grupo (`index.html`, `personagens/`):** seleção e posse exclusiva de personagens em tempo real, rolador integrado (`d4` a `d20`), magias completas, condições/buffs, entrega de itens e divisão de moedas entre personagens.
 - **Escudo do Mestre (`escudo-mestre/`, protegido por senha):** controle de combate e iniciativa, pedidos instantâneos de rolagem, rastreador de encontros, premiação de tesouros/XP, dano/cura em grupo e quadro público de descobertas sem spoilers.
-- **Livro I Completo (`livro-regras/`):** leitor web pesquisável com capítulos, tabelas, Grimório e Glossário.
+- **Referência de Regras (SRD OD2):** atalhos diretos para o [SRD oficial de Old Dragon 2ª Edição](https://olddragon.com.br/livros/srd) e seus [capítulos](https://olddragon.com.br/livros/srd/capitulos) (Atributos, Raça, Classe, Equipamento, Campanha, Combate, Magia).
 - **Aplicativo instalável (PWA):** suporte a instalação nativa via menu/configurações do navegador (`Instalar aplicativo` / `Adicionar à tela inicial`) com `manifest.webmanifest`, `sw.js` e ícones próprios sem cache de API/SSE ou páginas protegidas.
 
 ## Executar localmente
@@ -38,8 +38,6 @@ O servidor inicia por padrão em `http://localhost:3040` (configurável via vari
 │   └── apple-touch-icon.png          # Ícone iOS Safari 180x180
 ├── escudo-mestre/
 │   └── index.html                    # Portal de login e criação de mesas (sem spoilers)
-├── livro-regras/
-│   └── index.html                    # Livro I compilado para leitura e busca no navegador
 ├── personagens/
 │   ├── index.html                    # Hub de seleção e posse exclusiva de personagens
 │   └── dorgauth|eledriel|evendur|isiscarus|melina|veltan.html

@@ -263,6 +263,8 @@ function sanitizeEquipItem(it = {}) {
   if (Number.isFinite(Number(it.atqBonus)) && Number(it.atqBonus) !== 0) out.atqBonus = Math.trunc(Number(it.atqBonus));
   if (Number.isFinite(Number(it.danoBonus)) && Number(it.danoBonus) !== 0) out.danoBonus = Math.trunc(Number(it.danoBonus));
   if (it.atkModo && ["bac", "bad", "ambos"].includes(String(it.atkModo))) out.atkModo = String(it.atkModo);
+  const rawUrl = String(it.officialUrl || "").trim().slice(0, 200);
+  if (/^https?:\/\/[a-z0-9.-]+/i.test(rawUrl)) out.officialUrl = rawUrl;
   if (Number(it.usesPerDay) > 0) {
     out.usesPerDay = Math.max(1, Math.min(99, Math.trunc(Number(it.usesPerDay))));
     out.gastosHoje = Math.max(0, Math.min(out.usesPerDay, Math.trunc(Number(it.gastosHoje) || 0)));
@@ -295,6 +297,7 @@ function applyLootToChar(pj, charEntry, { po = 0, pp = 0, pc = 0, item = null })
         if (same.gastosHoje === undefined) same.gastosHoje = 0;
       }
       if (clean.desc && !same.desc) same.desc = clean.desc;
+      if (clean.officialUrl && !same.officialUrl) same.officialUrl = clean.officialUrl;
     } else if (st.equipamentos.length < 80) {
       st.equipamentos.push(clean);
     }
@@ -725,7 +728,7 @@ const server = http.createServer(async (req, res) => {
     const method = (req.method || "GET").toUpperCase();
     const rawPathname = new URL(req.url || "/", "http://localhost").pathname;
 
-    if (method === "GET" && (pathname === "/personagens" || pathname === "/escudo-mestre" || pathname === "/livro-regras" || rawPathname === "/odd2026")) {
+    if (method === "GET" && (pathname === "/personagens" || pathname === "/escudo-mestre" || rawPathname === "/odd2026")) {
       res.writeHead(302, { Location: rawPathname + "/" + search });
       res.end();
       return;
@@ -1709,7 +1712,6 @@ const server = http.createServer(async (req, res) => {
 
     let rel = pathname === "/" ? "/index.html" : pathname;
     if (rel === "/personagens" || rel === "/personagens/") rel = "/personagens/index.html";
-    if (rel === "/livro-regras" || rel === "/livro-regras/") rel = "/livro-regras/index.html";
     const resolved = path.resolve(ROOT, "." + rel);
     if (!resolved.startsWith(ROOT + path.sep)) {
       res.writeHead(403, { "Content-Type": "text/plain; charset=utf-8" });

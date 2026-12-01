@@ -7,7 +7,7 @@
 .od/private/*
 !.od/private/escudo-app.html
 
-# Diretório de fontes/PDFs originais de regras (já compilado em livro-regras/index.html)
+# Diretório local de fontes/PDFs de regras (não utilizado em runtime; regras apontam para o SRD oficial)
 regras/
 
 # Arquivos auxiliares em personagens/ e escudo-mestre/ não usados em runtime

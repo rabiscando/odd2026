@@ -1063,6 +1063,12 @@ function rollCheckD20(titulo, alvoBase, extraNote = "", meta = {}) {
   );
 }
 
+function fmtEquipUrlLink(url, label = "Ver no Old Dragon Online ↗") {
+  const safe = String(url || "").trim();
+  if (!/^https?:\/\/[a-z0-9.-]+/i.test(safe)) return "";
+  return ` · <a href="${esc(safe)}" target="_blank" rel="noopener noreferrer" style="color:var(--folha);font-weight:700">${esc(label)}</a>`;
+}
+
 function starterWeaponMatched(nome) {
   const clean = String(nome || "").toLowerCase().trim();
   return PJ.ataques.some(a => a.nome.toLowerCase().includes(clean) && !/\+\d+/.test(clean));
@@ -1090,7 +1096,8 @@ function buildEquipAttack(it, eqIdx) {
     dano: dmgExpr,
     obs: it.desc || "Arma equipada da Mochila.",
     fromEquipIdx: eqIdx,
-    magicBonus: atqBonus
+    magicBonus: atqBonus,
+    officialUrl: it.officialUrl || ""
   };
 }
 
@@ -1272,7 +1279,7 @@ function renderCombate() {
           <div class="atk-stats">${a.atq}× ataque · ${baLabel} · Dano ${esc(a.dano)}</div>
         </div>
       </div>
-      <p class="atk-obs">${esc(a.obs)}</p>
+      <p class="atk-obs">${esc(a.obs)}${fmtEquipUrlLink(a.officialUrl)}</p>
       <div class="atk-btns">${btnsHtml}</div>
     </article>`;
   }).join("");
@@ -1304,7 +1311,7 @@ function renderCombate() {
           <div class="atk-stats">${a.atq}× ataque · ${baLabel} · Dano ${esc(a.dano)}</div>
         </div>
       </div>
-      <p class="atk-obs">${esc(a.obs)}</p>
+      <p class="atk-obs">${esc(a.obs)}${fmtEquipUrlLink(a.officialUrl)}</p>
       ${opts ? `<div class="atk-opts">${opts}</div>` : ""}
       <div class="atk-btns">${btnsHtml}</div>
     </article>`;
@@ -1435,7 +1442,7 @@ function renderSpellSpecs(info, circ) {
 function renderSpellBody(nm, info, withActions = true) {
   const paras = (info.descricaoCompleta && info.descricaoCompleta.length)
     ? info.descricaoCompleta
-    : [info.resumo || "Consulte o Livro I."];
+    : [info.resumo || "Consulte o SRD de Old Dragon 2."];
   const descHtml = `<div class="magia-desc">${paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>`;
   const listaHtml = (info.detalhesLista && info.detalhesLista.length)
     ? `<ul class="magia-lista">${info.detalhesLista.map(li => `<li>${esc(li)}</li>`).join("")}</ul>`
@@ -1501,7 +1508,7 @@ function renderHabilidades() {
     const openAttr = S.magiasRecolhidas ? "" : "open";
     const magiasList = Object.entries(PJ.magias.lista).map(([circ, nomes]) => {
       const items = nomes.map(nm => {
-        const info = MAGIAS_CAT[nm] || { alcance: "—", duracao: "—", jp: "—", resumo: "Consulte o Livro I." };
+        const info = MAGIAS_CAT[nm] || { alcance: "—", duracao: "—", jp: "—", resumo: "Consulte o SRD de Old Dragon 2." };
         const disp = (PJ.magias.slots[circ] || 0) - (S.slotsGastos[circ] || 0);
         const revTag = info.reversa ? `<span class="tag sangue">R · Reversível</span>` : "";
         const circTag = `<span class="tag gema">${esc(info.tradicaoTexto || (PJ.magias.tipo + " " + circ))}</span>`;
@@ -1533,6 +1540,7 @@ function renderHabilidades() {
         <li><b>Toque:</b> a magia só se descarrega ao tocar; se o alvo resistir, exige ataque de toque.</li>
         <li><b>Memorização &amp; Reversas:</b> é possível memorizar a mesma magia mais de uma vez; magias com <b>R</b> exigem escolher na memorização se serão usadas na forma normal ou reversa (conforme alinhamento).</li>
       </ul>
+      <p style="margin:8px 0 0"><a href="https://olddragon.com.br/livros/srd/capitulos/magia" target="_blank" rel="noopener noreferrer" style="color:var(--gema);font-weight:700">Consultar capítulo de Magia no SRD ↗</a></p>
     </details>`;
 
     out += `<section class="card">
@@ -1622,7 +1630,7 @@ function renderMochila() {
       <div class="item-top">
         <div>
           <div class="item-nome">${esc(it.nome)}</div>
-          <div style="font-size:12.5px;color:var(--casca-2)">${esc(it.tipo || "item")} · ${cargaTxt}${it.dano && it.tipo === "arma" ? ` · Dano ${esc(it.dano)}` : ""}${it.desc ? " · " + esc(it.desc) : ""}</div>
+          <div style="font-size:12.5px;color:var(--casca-2)">${esc(it.tipo || "item")} · ${cargaTxt}${it.dano && it.tipo === "arma" ? ` · Dano ${esc(it.dano)}` : ""}${it.desc ? " · " + esc(it.desc) : ""}${fmtEquipUrlLink(it.officialUrl, "Ver no OD Online ↗")}</div>
         </div>
         <button type="button" class="btn claro sm" data-del-item="${idx}" aria-label="Remover ${esc(it.nome)}" style="min-width:36px">×</button>
       </div>

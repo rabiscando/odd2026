@@ -764,7 +764,7 @@ const AREAS = [
    "Aliada, ou com <b>Carisma difícil</b>: carrega um personagem médio em <b>voo</b> (bom para surpresa). Se algo a irritar, <b>solta o infeliz</b>.",
    "Entre a sujeira: ossos e equipamento de vítimas antigas."],
   enc:[[["aguia",5],["harpia",1,"Rainha Skarra, 29 PV, não ataca"]],[["aguiaG",2],["harpia",1,"Rainha Skarra"]],[["harpia",3],["harpia",1,"Rainha Skarra, 43 PV"]]],
-  tes:[["500 pp","espada curta de prata"],["500 pp","38 po","espada longa de prata"],["500 pp","38 po","espada curta +1"]],
+  tes:[["500 pp","<a href='https://olddragon.com.br/equipamentos/espada-curta-de-prata' target='_blank' rel='noopener noreferrer'>espada curta de prata</a>"],["500 pp","38 po","<a href='https://olddragon.com.br/equipamentos/espada-longa-de-prata' target='_blank' rel='noopener noreferrer'>espada longa de prata</a>"],["500 pp","38 po","espada curta +1 <span style='font-size:12.5px;color:var(--casca-2)'>(outros estágios: <a href='https://olddragon.com.br/equipamentos/espada-curta-de-prata' target='_blank' rel='noopener noreferrer'>espada curta de prata</a> · <a href='https://olddragon.com.br/equipamentos/espada-longa-de-prata' target='_blank' rel='noopener noreferrer'>espada longa de prata</a>)</span>"]],
   liga:[[8,"os ovos estão lá"],[11,"Ponte Longa"]]},
  {id:11,nome:"Ponte Longa",lugar:"Do Carvalho Seco a Vael-Mor",alt:"100 m",tags:"A",xy:[49.6,11.9],
   leia:"Essa é a maior ponte suspensa de Ramalto. Cipós mais grossos que cordas conectam o Carvalho Seco até a imponente Vael-Mor, que se agiganta diante dos personagens. A ponte sobe em inclinação e tem dois vãos de 30 metros, com uma plataforma de vigília no meio, suspensa a cerca de 100 metros do chão. Vários cipós que a prendiam às árvores vizinhas arrebentaram, e agora tudo balança.",
@@ -808,7 +808,7 @@ const AREAS = [
    "Gema fora do tronco, inteira ou não: <b>a seiva para e Vael-Mor volta a cantar aos poucos</b>. A floresta só se cura se o Círculo também for afastado.",
    "<b>Sem luta</b>: convencê-la de que o grupo partilha sua lógica (<b>Carisma difícil</b>), ou <b>empurrá-la da plataforma</b>."],
   enc:[[["brotante",2],["consciente",1,"Raíssa"]],[["enraizado",2],["consciente",1,"Raíssa"]],[["consciente",2],["treant",1,"Raíssa"]]],
-  tesFixo:"Gema-semente: em contato com uma planta, guarda <b>1 PV por dia</b> (máx. 30). Uma vez por dia cura o portador ou outra criatura viva. O portador ganha <b>Herbalismo</b>, dos druidas.",
+  tesFixo:"<a href='https://olddragon.com.br/equipamentos/gema-semente' target='_blank' rel='noopener noreferrer'><b>Gema-semente</b></a>: em contato com uma planta, guarda <b>1 PV por dia</b> (máx. 30). Uma vez por dia cura o portador ou outra criatura viva. O portador ganha <b>Herbalismo</b>, dos druidas.",
   ferr:"gema",liga:[[12,"passagem secreta"],[11,"Ponte Longa"]]}
 ];
 
@@ -1558,6 +1558,20 @@ if(location.hash.includes("teste")){
         label: "Espada curta +1",
         desc: "Arma mágica (1d6+1 · +1 ataque · Cortante)",
         item: { nome: "Espada curta +1", qtd: 1, carga: 1, tipo: "arma", dano: "1d6", atqBonus: 1, danoBonus: 1, atkModo: "bac", desc: "Arma Mágica (+1 ataque e +1 dano, 1d6, Cortante)." }
+      },
+      {
+        id: "a10-espada-curta-prata",
+        label: "Espada curta de prata",
+        desc: "Arma de prata (1d6 · Cortante · opção alternativa)",
+        officialUrl: "https://olddragon.com.br/equipamentos/espada-curta-de-prata",
+        item: { nome: "Espada curta de prata", qtd: 1, carga: 1, tipo: "arma", dano: "1d6", atqBonus: 0, danoBonus: 0, atkModo: "bac", desc: "Espada curta de prata (1d6, Cortante).", officialUrl: "https://olddragon.com.br/equipamentos/espada-curta-de-prata" }
+      },
+      {
+        id: "a10-espada-longa-prata",
+        label: "Espada longa de prata",
+        desc: "Arma de prata (1d8 · Cortante · opção alternativa)",
+        officialUrl: "https://olddragon.com.br/equipamentos/espada-longa-de-prata",
+        item: { nome: "Espada longa de prata", qtd: 1, carga: 2, tipo: "arma", dano: "1d8", atqBonus: 0, danoBonus: 0, atkModo: "bac", desc: "Espada longa de prata (1d8, Cortante).", officialUrl: "https://olddragon.com.br/equipamentos/espada-longa-de-prata" }
       }
     ],
     13: [
@@ -1568,7 +1582,8 @@ if(location.hash.includes("teste")){
         id: "a14-gema",
         label: "Gema-semente",
         desc: "Relíquia de Vael-Mor (cura 1d8+4 PV 1×/dia; Herbalismo)",
-        item: { nome: "Gema-semente", qtd: 1, carga: 0, tipo: "consumivel", cura: "1d8+4", usesPerDay: 1, gastosHoje: 0, desc: "Em contato com planta, guarda 1 PV/dia (máx. 30). 1×/dia cura portador ou aliado; concede Herbalismo." }
+        officialUrl: "https://olddragon.com.br/equipamentos/gema-semente",
+        item: { nome: "Gema-semente", qtd: 1, carga: 0, tipo: "consumivel", cura: "1d8+4", usesPerDay: 1, gastosHoje: 0, desc: "Em contato com planta, guarda 1 PV/dia (máx. 30). 1×/dia cura portador ou aliado; concede Herbalismo.", officialUrl: "https://olddragon.com.br/equipamentos/gema-semente" }
       }
     ]
   };
@@ -1586,11 +1601,15 @@ if(location.hash.includes("teste")){
       const st = hist.length
         ? `<span class="loot-status">Entregue → ${esc(hist[0].to)}${hist.length > 1 ? ` (${hist.length}×)` : ""}</span>`
         : `<span class="loot-status free">Disponível</span>`;
+      const refUrl = l.officialUrl || (l.item && l.item.officialUrl) || "";
+      const refLink = refUrl && /^https?:\/\//i.test(refUrl)
+        ? `<a href="${esc(refUrl)}" target="_blank" rel="noopener noreferrer" style="display:inline-block;font-size:11.5px;font-weight:700;color:var(--folha,#2f6446);margin-top:3px;margin-right:8px">Ficha OD Online ↗</a>`
+        : "";
       return `<div class="loot-row">
         <div class="loot-info">
           <b>${esc(l.label)}</b>
           <small>${esc(l.desc)}</small>
-          ${st}
+          ${refLink}${st}
         </div>
         <button type="button" class="loot-btn${hist.length ? " alt" : ""}" data-award-preset="${esc(l.id)}" data-area-id="${a.id}">${hist.length ? "Entregar +" : "Entregar…"}</button>
       </div>`;
@@ -1742,6 +1761,7 @@ if(location.hash.includes("teste")){
                 <div class="aw-field"><label for="awItemUsesPerDay">Usos/dia (0 = consome qtd)</label><input id="awItemUsesPerDay" type="number" min="0" value="${Number(it.usesPerDay || 0)}"></div>
                 <div class="aw-field"><label for="awItemDesc">Descrição / Notas na mochila</label><input id="awItemDesc" value="${esc(it.desc || "")}" placeholder="Opcional"></div>
               </div>
+              <div class="aw-field"><label for="awItemUrl">Link oficial (opcional)</label><input id="awItemUrl" type="url" value="${esc(it.officialUrl || "")}" placeholder="https://olddragon.com.br/equipamentos/..."></div>
               <div class="aw-row3" id="awWeaponRow" style="display:${tipo === "arma" ? "grid" : "none"}">
                 <div class="aw-field"><label for="awAtqBonus">Bônus Atq</label><input id="awAtqBonus" type="number" value="${Number(it.atqBonus || 0)}"></div>
                 <div class="aw-field"><label for="awDanoBonus">Bônus Dano</label><input id="awDanoBonus" type="number" value="${Number(it.danoBonus || 0)}"></div>
@@ -1832,7 +1852,8 @@ if(location.hash.includes("teste")){
           atqBonus: tipo === "arma" ? (Number($("#awAtqBonus", awDlg)?.value) || 0) : 0,
           danoBonus: tipo === "arma" ? (Number($("#awDanoBonus", awDlg)?.value) || 0) : 0,
           atkModo: $("#awAtkModo", awDlg)?.value || "bac",
-          desc: ($("#awItemDesc", awDlg)?.value || "").trim()
+          desc: ($("#awItemDesc", awDlg)?.value || "").trim(),
+          officialUrl: ($("#awItemUrl", awDlg)?.value || "").trim()
         } : null;
         if (item && usesPerDay > 0) {
           item.usesPerDay = usesPerDay;
